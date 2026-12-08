@@ -162,7 +162,7 @@ Os termos de busca são auxiliares de indexação e não representam necessariam
 
 **Arquivo:** PORT_INST_MS.md
 
-**Tipo:** Compilação de atos normativos instituidoras do PGD em unidades do Ministério da Saúde.
+**Tipo:** Compilação de atos normativos que instituem o PGD em unidades do Ministério da Saúde.
 
 **Órgão:** Ministério da Saúde — diferentes unidades administrativas.
 
