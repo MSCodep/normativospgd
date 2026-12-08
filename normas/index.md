@@ -1,30 +1,69 @@
-# CATÁLOGO DE NORMATIVOS DO PGD
+# BASE DE NORMATIVOS DO PROGRAMA DE GESTÃO E DESEMPENHO – PGD
+## Ministério da Saúde
 
-Esta página reúne os documentos normativos utilizados como referência para o Programa de Gestão e Desempenho (PGD) no Ministério da Saúde.
+Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), normas específicas de gestão de pessoas e atos de implementação no âmbito do Ministério da Saúde.
 
-## Normativos disponíveis
+## 1. Normas gerais do PGD
 
-1. **Decreto nº 11.072/2022**
-   - [Consultar documento integral](DEC_11072)
+### Decreto nº 11.072, de 17 de maio de 2022
+**Objeto:** Dispõe sobre o Programa de Gestão e Desempenho da administração pública federal direta, autárquica e fundacional.
 
-2. **Portaria GM/MS nº 3.699/2022**
-   - [Consultar documento integral](GM_3699_2022)
+**Temas relacionados:** instituição do PGD, âmbito de aplicação, participantes, modalidades, gestão orientada a resultados e entregas.
 
-3. **Instrução Normativa nº 137/2026**
-   - [Consultar documento integral](IN_137_2026)
+[Consultar texto integral](DEC_11072)
 
-4. **Instrução Normativa nº 21/2024**
-   - [Consultar documento integral](IN_21_2024)
+### Instrução Normativa Conjunta SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023 – texto compilado
+**Objeto:** Estabelece orientações para implementação e execução do PGD pelos órgãos e entidades integrantes do SIPEC e do SIORG.
 
-5. **Instrução Normativa nº 24/2023 – compilada**
-   - [Consultar documento integral](IN_24_2023_compilada)
+**Temas relacionados:** conceitos, planejamento, plano de entregas, plano de trabalho, execução, avaliação, acompanhamento e gestão por resultados.
 
-6. **Instrução Normativa nº 52/2023**
-   - [Consultar documento integral](IN_52_2023)
+[Consultar texto integral](IN_24_2023_compilada)
 
-7. **Documento PORT_INST_MS**
-   - [Consultar documento integral](PORT_INST_MS)
+## 2. Normas complementares e alterações
 
-## Orientação de consulta
+### Instrução Normativa Conjunta SGP-SRT-SEGES/MGI nº 52, de 21 de dezembro de 2023
+**Objeto:** Estabelece orientações relativas às regras de gestão de pessoas no âmbito do PGD.
 
-Os documentos integrais estão disponíveis nos respectivos links. Para respostas sobre o PGD, deve-se considerar o texto dos normativos e suas disposições aplicáveis.
+**Temas relacionados:** avaliação de desempenho, consequências da avaliação, compensação de carga horária e desconto em folha.
+
+[Consultar texto integral](IN_52_2023)
+
+### Instrução Normativa Conjunta SEGES-SGP-SRT/MGI nº 21, de 16 de julho de 2024
+**Objeto:** Altera a IN Conjunta nº 24/2023.
+
+**Temas relacionados:** conceitos, estágio probatório, teletrabalho, movimentação de agentes públicos e acompanhamento presencial.
+
+[Consultar texto integral](IN_21_2024)
+
+### Instrução Normativa Conjunta SEGES/SGP/SRT/MGI nº 137, de 8 de abril de 2026
+**Objeto:** Altera a IN Conjunta nº 24/2023.
+
+**Temas relacionados:** estágio probatório, critérios de seleção, situações específicas de agentes públicos e pactuação de plano de trabalho.
+
+[Consultar texto integral](IN_137_2026)
+
+## 3. Normas específicas do Ministério da Saúde
+
+### Portaria GM/MS nº 3.699, de 30 de setembro de 2022
+**Objeto:** Autoriza a implementação do PGD no âmbito do Ministério da Saúde.
+
+**Temas relacionados:** modalidades de participação, teletrabalho, agentes públicos participantes, condições de implementação e regras institucionais.
+
+**Observação:** o arquivo disponibilizado contém texto compilado com alterações posteriores.
+
+[Consultar texto integral](GM_3699_2022)
+
+### Compilação de portarias instituidoras do PGD nas unidades do Ministério da Saúde
+**Arquivo:** PORT_INST_MS.md
+
+**Objeto:** Reúne atos que estabelecem procedimentos gerais e instituem o PGD em unidades específicas do Ministério da Saúde.
+
+**Temas relacionados:** regras locais, modalidades, participação, competências das chefias, pactuação e acompanhamento dos planos de trabalho.
+
+[Consultar compilação](PORT_INST_MS)
+
+## Orientação para consulta
+
+Os documentos devem ser interpretados em conjunto, observando-se a hierarquia normativa, as alterações posteriores e o âmbito de aplicação de cada ato.
+
+Em caso de dúvida sobre a vigência ou aplicação de determinada disposição, deve-se identificar o dispositivo específico e verificar suas alterações posteriores.
