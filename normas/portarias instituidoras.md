@@ -4,7 +4,7 @@ MINISTÉRIO DA SAÚDE
 ================================================================================
 
 --------------------------------------------------------------------------------
-ARQUIVO 1: portaria_conjur_ms_n_4_2024.txt
+ARQUIVO 1: portaria_conjur_ms_n_4_2024
 --------------------------------------------------------------------------------
 MINISTÉRIO DA SAÚDE
 BOLETIM DE SERVIÇO ELETRÔNICO
@@ -126,7 +126,7 @@ Assinatura da chefia imediata: ___________________________________
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 2: portaria_denasus_ms_n_1_2024.txt
+ARQUIVO 2: portaria_denasus_ms_n_1_2024
 --------------------------------------------------------------------------------
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 31/10/2024 | Edição: 211 | Seção: 1 | Página: 476
@@ -221,7 +221,7 @@ Este conteúdo não substitui o publicado na versão certificada.
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 3: portaria_gm_ms_n_5_660_2024_gabinete_da_ministra.txt
+ARQUIVO 3: portaria_gm_ms_n_5_660_2024_gabinete_da_ministra
 --------------------------------------------------------------------------------
 MINISTÉRIO DA SAÚDE
 BOLETIM DE SERVIÇO ELETRÔNICO
@@ -346,7 +346,7 @@ Assinatura da chefia imediata: ___________________________________
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 4: portaria_saes_ms_n_2_209_2024.txt
+ARQUIVO 4: portaria_saes_ms_n_2_209_2024
 --------------------------------------------------------------------------------
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 01/11/2024 | Edição: 212 | Seção: 1 | Página: 259
@@ -465,7 +465,7 @@ Este conteúdo não substitui o publicado na versão certificada.
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 5: portaria_saps_ms_n_109_2024.txt
+ARQUIVO 5: portaria_saps_ms_n_109_2024
 --------------------------------------------------------------------------------
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 31/10/2024 | Edição: 211 | Seção: 1 | Página: 477
@@ -558,7 +558,7 @@ Este conteúdo não substitui o publicado na versão certificada.
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 6: portaria_se_ms_n_598_2024.txt
+ARQUIVO 6: portaria_se_ms_n_598_2024
 --------------------------------------------------------------------------------
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 22/10/2024 | Edição: 205 | Seção: 1 | Página: 94
@@ -651,7 +651,7 @@ Este conteúdo não substitui o publicado na versão certificada.
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 7: portaria_sectics_ms_n_1_2024.txt
+ARQUIVO 7: portaria_sectics_ms_n_1_2024
 --------------------------------------------------------------------------------
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 31/10/2024 | Edição: 211 | Seção: 1 | Página: 477
@@ -749,7 +749,7 @@ Este conteúdo não substitui o publicado na versão certificada.
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 8: portaria_seidigi_ms_n_1_2024.txt
+ARQUIVO 8: portaria_seidigi_ms_n_1_2024
 --------------------------------------------------------------------------------
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 15/05/2024 | Edição: 93 | Seção: 1 | Página: 103
@@ -889,7 +889,7 @@ Este conteúdo não substitui o publicado na versão certificada.
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 9: portaria_sesai_ms_n_153_2024.txt
+ARQUIVO 9: portaria_sesai_ms_n_153_2024
 --------------------------------------------------------------------------------
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 04/11/2024 | Edição: 213 | Seção: 2 | Página: 60
@@ -984,7 +984,7 @@ Este conteúdo não substitui o publicado na versão certificada.
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 10: portaria_sgtes_ms_n_21_2024.txt
+ARQUIVO 10: portaria_sgtes_ms_n_21_2024
 --------------------------------------------------------------------------------
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 01/11/2024 | Edição: 212 | Seção: 1 | Página: 260
@@ -1086,7 +1086,7 @@ Este conteúdo não substitui o publicado na versão certificada.
 
 
 --------------------------------------------------------------------------------
-ARQUIVO 11: portaria_svsa_ms_n_96_2024.txt
+ARQUIVO 11: portaria_svsa_ms_n_96_2024
 --------------------------------------------------------------------------------
 DIÁRIO OFICIAL DA UNIÃO
 Publicado em: 31/10/2024 | Edição: 211 | Seção: 2 | Página: 118
