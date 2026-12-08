@@ -1,0 +1,192 @@
+# METADADOS NORMATIVOS — BASE DE CONHECIMENTO PGD
+
+## Finalidade deste arquivo
+
+Este documento contém metadados estruturados para apoiar a recuperação de informações pelo chatbot institucional do Programa de Gestão e Desempenho (PGD) do Ministério da Saúde.
+
+Não constitui norma, orientação administrativa ou material de divulgação. Os metadados não substituem os textos integrais dos atos normativos.
+
+Os termos de busca são auxiliares de indexação e não representam necessariamente expressões literais utilizadas pelos normativos.
+
+---
+
+## DOCUMENTO 01 — DECRETO Nº 11.072/2022
+
+**Arquivo:** DEC_11072.md
+
+**Tipo:** Decreto
+
+**Data:** 17 de maio de 2022
+
+**Órgão emissor:** Presidência da República
+
+**Ementa oficial:** Dispõe sobre o Programa de Gestão e Desempenho - PGD da administração pública federal direta, autárquica e fundacional.
+
+**Objeto:** Estabelece disposições gerais sobre o PGD no âmbito da administração pública federal.
+
+**Temas:** instituição do PGD; âmbito de aplicação; agentes públicos; autorização; implementação; modalidades; gestão orientada a resultados; entregas; acompanhamento e avaliação.
+
+**Termos de busca:** Decreto 11072; Decreto 11.072; PGD federal; Programa de Gestão e Desempenho; instituição do PGD; modalidades de trabalho; teletrabalho; trabalho presencial; resultados; entregas.
+
+**Relações normativas:** regulamentação geral do PGD; referência para a IN Conjunta nº 24/2023 e para a Portaria GM/MS nº 3.699/2022.
+
+**Texto integral:** [DEC_11072.md](DEC_11072)
+
+---
+
+## DOCUMENTO 02 — PORTARIA GM/MS Nº 3.699/2022
+
+**Arquivo:** GM_3699_2022.md
+
+**Tipo:** Portaria
+
+**Data:** 30 de setembro de 2022
+
+**Órgão emissor:** Ministério da Saúde — Gabinete do Ministro
+
+**Situação do arquivo:** Texto compilado com alterações das Portarias GM/MS nº 3.882/2022 e nº 5.359/2024.
+
+**Ementa oficial:** Autoriza a implementação do Programa de Gestão e Desempenho - PGD no âmbito do Ministério da Saúde.
+
+**Objeto:** Disciplina a autorização e disposições institucionais para implementação do PGD no Ministério da Saúde.
+
+**Temas:** modalidades; teletrabalho integral e parcial; participação; agentes públicos; convocação presencial; sistema informatizado; condições de implementação; vedações.
+
+**Termos de busca:** PGD Ministério da Saúde; Portaria 3699; Portaria GM/MS 3.699; implementação do PGD no MS; participação no PGD; convocação presencial; 72 horas; modalidades no Ministério da Saúde.
+
+**Relações normativas:** Decreto nº 11.072/2022; IN Conjunta nº 24/2023; Portarias GM/MS nº 3.882/2022 e nº 5.359/2024.
+
+**Texto integral:** [GM_3699_2022.md](GM_3699_2022)
+
+---
+
+## DOCUMENTO 03 — INSTRUÇÃO NORMATIVA CONJUNTA Nº 24/2023
+
+**Arquivo:** IN_24_2023_compilada.md
+
+**Tipo:** Instrução Normativa Conjunta
+
+**Data:** 28 de julho de 2023
+
+**Órgãos emissores:** SEGES, SGPRT e MGI.
+
+**Ementa oficial:** Estabelece orientações a serem observadas pelos órgãos e entidades integrantes do Sistema de Pessoal Civil da Administração Federal - SIPEC e do Sistema de Organização e Inovação Institucional do Governo Federal - SIORG, relativas à implementação e execução do Programa de Gestão e Desempenho - PGD.
+
+**Objeto:** Estabelece orientações, critérios e procedimentos gerais para implementação e execução do PGD.
+
+**Temas:** conceitos; objetivos; planejamento; unidades instituidoras; unidades de execução; plano de entregas; plano de trabalho; Termo de Ciência e Responsabilidade; pactuação; execução; acompanhamento; avaliação; gestão por resultados.
+
+**Termos de busca:** IN 24; IN 24/2023; Instrução Normativa 24; plano de trabalho; plano de entregas; TCR; avaliação do plano; execução do PGD; unidade de execução; participante; chefia; pactuação; metas; entregas.
+
+**Relações normativas:** Decreto nº 11.072/2022; IN Conjunta nº 21/2024; IN Conjunta nº 52/2023; IN Conjunta nº 137/2026.
+
+**Observação:** utilizar a versão compilada disponibilizada neste repositório, considerando as alterações incorporadas ao texto.
+
+**Texto integral:** [IN_24_2023_compilada.md](IN_24_2023_compilada)
+
+---
+
+## DOCUMENTO 04 — INSTRUÇÃO NORMATIVA CONJUNTA Nº 52/2023
+
+**Arquivo:** IN_52_2023.md
+
+**Tipo:** Instrução Normativa Conjunta
+
+**Data:** 21 de dezembro de 2023
+
+**Órgãos emissores:** SGP, SRT e SEGES/MGI.
+
+**Ementa oficial:** Estabelece orientações a serem observadas pelos órgãos e entidades integrantes do Sistema de Pessoal Civil da Administração Federal - SIPEC e do Sistema de Organização e Inovação Institucional do Governo Federal - SIORG, relativas às regras de gestão de pessoas no âmbito do Programa de Gestão e Desempenho - PGD.
+
+**Objeto:** Estabelece regras de gestão de pessoas relacionadas ao PGD.
+
+**Temas:** gestão de desempenho; avaliação; política de consequências; plano de trabalho inadequado; compensação de carga horária; desconto em folha; justificativas; providências decorrentes da avaliação.
+
+**Termos de busca:** IN 52; IN 52/2023; gestão de pessoas no PGD; avaliação inadequada; execução abaixo do esperado; inexecução; compensação de horas; desconto em folha; política de consequências.
+
+**Relações normativas:** Decreto nº 11.072/2022 e IN Conjunta nº 24/2023.
+
+**Texto integral:** [IN_52_2023.md](IN_52_2023)
+
+---
+
+## DOCUMENTO 05 — INSTRUÇÃO NORMATIVA CONJUNTA Nº 21/2024
+
+**Arquivo:** IN_21_2024.md
+
+**Tipo:** Instrução Normativa Conjunta
+
+**Data:** 16 de julho de 2024
+
+**Órgãos emissores:** SEGES, SGP e SRT/MGI.
+
+**Ementa oficial:** Altera a Instrução Normativa Conjunta SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023, que estabelece orientações a serem observadas pelos órgãos e entidades integrantes do SIPEC e do SIORG relativas à implementação e execução do PGD.
+
+**Objeto:** Promove alterações na IN Conjunta nº 24/2023.
+
+**Temas:** conceitos; participante; carga horária disponível; estágio probatório; acompanhamento presencial; teletrabalho; movimentação de agentes públicos; condições de participação.
+
+**Termos de busca:** IN 21; IN 21/2024; alteração da IN 24; estágio probatório; primeiro ano; teletrabalho; movimentação; carga horária disponível; participante do PGD.
+
+**Relações normativas:** altera a IN Conjunta nº 24/2023; relacionada ao Decreto nº 11.072/2022.
+
+**Texto integral:** [IN_21_2024.md](IN_21_2024)
+
+---
+
+## DOCUMENTO 06 — INSTRUÇÃO NORMATIVA CONJUNTA Nº 137/2026
+
+**Arquivo:** IN_137_2026.md
+
+**Tipo:** Instrução Normativa Conjunta
+
+**Data:** 8 de abril de 2026
+
+**Órgãos emissores:** SEGES, SGP e SRT/MGI.
+
+**Ementa oficial:** Altera a Instrução Normativa Conjunta SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023, que estabelece orientações a serem observadas pelos órgãos e entidades integrantes do SIPEC e do SIORG relativas à implementação e execução do PGD.
+
+**Objeto:** Promove alterações na IN Conjunta nº 24/2023.
+
+**Temas:** estágio probatório; seleção para participação; teletrabalho; movimentação de agentes públicos; situações específicas de participação; pactuação do plano de trabalho por ocupantes de cargos de chefia.
+
+**Termos de busca:** IN 137; IN 137/2026; alteração da IN 24; estágio probatório; teletrabalho no estágio probatório; movimentação; seleção de participantes; chefias; plano de trabalho.
+
+**Relações normativas:** altera a IN Conjunta nº 24/2023; relacionada ao Decreto nº 11.072/2022 e à IN Conjunta nº 21/2024.
+
+**Texto integral:** [IN_137_2026.md](IN_137_2026)
+
+---
+
+## DOCUMENTO 07 — PORTARIAS INSTITUIDORAS DO PGD NO MINISTÉRIO DA SAÚDE
+
+**Arquivo:** PORT_INST_MS.md
+
+**Tipo:** Compilação de atos normativos instituidoras do PGD em unidades do Ministério da Saúde.
+
+**Órgão:** Ministério da Saúde — diferentes unidades administrativas.
+
+**Objeto:** Reúne portarias que estabelecem procedimentos gerais e instituem o PGD em unidades específicas do Ministério da Saúde.
+
+**Temas:** instituição do PGD nas unidades; regras específicas; modalidades; participação; competências das chefias; pactuação; acompanhamento; avaliação; procedimentos locais.
+
+**Termos de busca:** portaria instituidora; PGD por unidade; regras específicas do PGD; unidade instituidora; unidade de execução; procedimentos locais; portaria da unidade; implementação local.
+
+**Relações normativas:** Decreto nº 11.072/2022; Portaria GM/MS nº 3.699/2022; Portaria GM/MS nº 5.359/2024; IN Conjunta nº 24/2023 e demais normas aplicáveis.
+
+**Observação:** esta compilação reúne diferentes atos. A identificação da unidade, da portaria específica e de sua vigência deve ser feita a partir do respectivo texto. Não tratar o arquivo como se fosse uma única portaria.
+
+**Texto integral:** [PORT_INST_MS.md](PORT_INST_MS)
+
+---
+
+## REGRAS DE UTILIZAÇÃO DOS METADADOS
+
+1. Os metadados servem para localizar documentos e temas, não para fundamentar isoladamente respostas jurídicas.
+2. A resposta do chatbot deve ser fundamentada no texto integral do dispositivo normativo aplicável.
+3. Quando houver alteração normativa, identificar a norma alteradora e a redação aplicável.
+4. Não presumir revogação quando o documento apenas altera outro ato.
+5. Diferenciar normas gerais do PGD de atos específicos do Ministério da Saúde.
+6. Para regras específicas de unidades, consultar a portaria correspondente dentro da compilação PORT_INST_MS.md.
+7. Quando não houver informação suficiente nos documentos disponíveis, informar a limitação e não inventar procedimentos, prazos ou competências.
+8. Sempre que possível, indicar o número do ato, artigo, parágrafo e inciso que fundamentam a resposta.
