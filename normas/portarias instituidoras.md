@@ -1,5 +1,5 @@
 ================================================================================
-COMPILAÇÃO DE PORTARIAS - PROGRAMA DE GESTÃO E DESEMPENHO (PGD)
+PORTARIAS INSTITUIDORAS- PROGRAMA DE GESTÃO E DESEMPENHO (PGD)
 MINISTÉRIO DA SAÚDE
 ================================================================================
 
