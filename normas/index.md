@@ -1,4 +1,5 @@
 # BASE DE NORMATIVOS DO PROGRAMA DE GESTÃO E DESEMPENHO – PGD
+
 ## Ministério da Saúde
 
 Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), normas específicas de gestão de pessoas e atos de implementação no âmbito do Ministério da Saúde.
@@ -6,6 +7,7 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 ## 1. Normas gerais do PGD
 
 ### Decreto nº 11.072, de 17 de maio de 2022
+
 **Objeto:** Dispõe sobre o Programa de Gestão e Desempenho da administração pública federal direta, autárquica e fundacional.
 
 **Temas relacionados:** instituição do PGD, âmbito de aplicação, participantes, modalidades, gestão orientada a resultados e entregas.
@@ -13,6 +15,7 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 [Consultar texto integral](DEC_11072)
 
 ### Instrução Normativa Conjunta SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023 – texto compilado
+
 **Objeto:** Estabelece orientações para implementação e execução do PGD pelos órgãos e entidades integrantes do SIPEC e do SIORG.
 
 **Temas relacionados:** conceitos, planejamento, plano de entregas, plano de trabalho, execução, avaliação, acompanhamento e gestão por resultados.
@@ -22,6 +25,7 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 ## 2. Normas complementares e alterações
 
 ### Instrução Normativa Conjunta SGP-SRT-SEGES/MGI nº 52, de 21 de dezembro de 2023
+
 **Objeto:** Estabelece orientações relativas às regras de gestão de pessoas no âmbito do PGD.
 
 **Temas relacionados:** avaliação de desempenho, consequências da avaliação, compensação de carga horária e desconto em folha.
@@ -29,6 +33,7 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 [Consultar texto integral](IN_52_2023)
 
 ### Instrução Normativa Conjunta SEGES-SGP-SRT/MGI nº 21, de 16 de julho de 2024
+
 **Objeto:** Altera a IN Conjunta nº 24/2023.
 
 **Temas relacionados:** conceitos, estágio probatório, teletrabalho, movimentação de agentes públicos e acompanhamento presencial.
@@ -36,6 +41,7 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 [Consultar texto integral](IN_21_2024)
 
 ### Instrução Normativa Conjunta SEGES/SGP/SRT/MGI nº 137, de 8 de abril de 2026
+
 **Objeto:** Altera a IN Conjunta nº 24/2023.
 
 **Temas relacionados:** estágio probatório, critérios de seleção, situações específicas de agentes públicos e pactuação de plano de trabalho.
@@ -45,6 +51,7 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 ## 3. Normas específicas do Ministério da Saúde
 
 ### Portaria GM/MS nº 3.699, de 30 de setembro de 2022
+
 **Objeto:** Autoriza a implementação do PGD no âmbito do Ministério da Saúde.
 
 **Temas relacionados:** modalidades de participação, teletrabalho, agentes públicos participantes, condições de implementação e regras institucionais.
@@ -54,6 +61,7 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 [Consultar texto integral](GM_3699_2022)
 
 ### Compilação de portarias instituidoras do PGD nas unidades do Ministério da Saúde
+
 **Arquivo:** PORT_INST_MS.md
 
 **Objeto:** Reúne atos que estabelecem procedimentos gerais e instituem o PGD em unidades específicas do Ministério da Saúde.
@@ -61,6 +69,12 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 **Temas relacionados:** regras locais, modalidades, participação, competências das chefias, pactuação e acompanhamento dos planos de trabalho.
 
 [Consultar compilação](PORT_INST_MS)
+
+## 4. Metadados técnicos
+
+Arquivo complementar com informações estruturadas para identificação e recuperação dos documentos normativos, incluindo referências, assuntos, palavras-chave e relações entre normas.
+
+[Consultar metadados normativos](METADADOS_NORMATIVOS)
 
 ## Orientação para consulta
 
