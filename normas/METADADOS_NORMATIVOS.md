@@ -180,6 +180,39 @@ Os termos de busca são auxiliares de indexação e não representam necessariam
 
 ---
 
+## DOCUMENTO 08 — ORIENTAÇÕES OPERACIONAIS SOBRE O PETRVS
+
+**Arquivo:** ORIENTACOES_PETRVS.md
+
+**Tipo:** Documento técnico de orientação operacional.
+
+**Órgão responsável:** Ministério da Saúde — área responsável pela gestão do PGD.
+
+**Público de referência:** participantes do PGD, chefias e unidades de Gestão de Pessoas.
+
+**Objeto:** Consolida orientações operacionais sobre a utilização do sistema PETRVS no âmbito do Ministério da Saúde.
+
+**Temas:** acesso ao sistema; conta Gov.br; integração com SIAPE e SouGov; sincronização de dados funcionais; lotação e exercício; perfis de acesso; chefia titular; chefia substituta; delegado; Planos de Entregas; Planos de Trabalho; pactuação; assinatura; repactuação; cancelamento; afastamentos; registro de ocorrências; mudança de chefia; movimentação de participantes; suporte operacional.
+
+**Termos de busca:** PETRVS; sistema PGD; acesso PETRVS; login Gov.br; cadastro no PETRVS; sincronização SIAPE; SouGov; lotação; exercício; perfil de chefia; perfil delegado; chefia substituta; Plano de Entregas; Plano de Trabalho; criar plano; assinar plano; alterar plano; repactuar plano; cancelar plano; afastamento; ocorrência; mudança de chefia; Webatendimento; erro no sistema.
+
+**Relações temáticas:** Decreto nº 11.072/2022; IN Conjunta nº 24/2023 e alterações; Portaria GM/MS nº 3.699/2022; demais atos institucionais aplicáveis ao PGD no Ministério da Saúde.
+
+**Fonte principal:** FAQ oficial do Webatendimento PETRVS/PGD do Ministério da Saúde.
+
+**Fonte complementar:** página oficial do Manual do Participante do PETRVS.
+
+**Texto integral:** [ORIENTACOES_PETRVS.md](ORIENTACOES_PETRVS)
+
+**Observações de utilização:**
+1. Este documento é uma fonte de orientação operacional e não constitui ato normativo.
+2. Não substitui os textos integrais dos atos normativos nem os manuais institucionais.
+3. As orientações devem ser utilizadas para responder dúvidas sobre o funcionamento do PETRVS, respeitando os limites do conteúdo documentado.
+4. Não presumir funcionalidades, procedimentos, prazos ou competências que não estejam expressamente descritos.
+5. Quando não houver informação suficiente para responder a uma dúvida operacional, encaminhar o usuário ao Webatendimento PETRVS/PGD.
+6. Não utilizar este documento isoladamente como fundamento para interpretação ou resposta sobre regras jurídicas do PGD.
+
+
 ## REGRAS DE UTILIZAÇÃO DOS METADADOS
 
 1. Os metadados servem para localizar documentos e temas, não para fundamentar isoladamente respostas jurídicas.
