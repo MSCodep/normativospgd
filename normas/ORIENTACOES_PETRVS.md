@@ -1,5 +1,3 @@
----
-
 # ORIENTAÇÕES SOBRE O SISTEMA PETRVS
 
 ## 1. Conhecendo o PETRVS
