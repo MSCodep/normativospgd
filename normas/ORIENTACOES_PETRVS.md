@@ -138,9 +138,13 @@ As possibilidades de alteração dependem do estágio em que se encontra o Plano
 
 ### 5.4. Cancelamento ou exclusão
 
-- Planos em rascunho, sem assinaturas, podem ser excluídos pelo participante ou pela chefia.
-- Após a pactuação, o participante não consegue excluir o plano por conta própria.
-- Quando houver necessidade de interromper ou invalidar um plano já assinado, a chefia deverá ajustar a data de encerramento ou solicitar providências à gestão do sistema, desde que o plano ainda não tenha sido avaliado.
+O cancelamento de um Plano de Trabalho no PETRVS é uma medida de exceção e controle, utilizada apenas quando a pactuação perde seu objeto ou apresenta inconsistência que impede sua manutenção no sistema.
+Antes de pedir o cancelamento, avalie se a situação não pode ser resolvida pelo fluxo regular:
+- **Devolução para ajustes:** Quando o plano está em elaboração ou em execução e precisa apenas de repactuação de metas, entregas ou prazos.
+- **Encerramento / Conclusão:** Quando o plano foi executado regularmente até o fim da vigência ou até a data de movimentação do participante.
+Planos em elaboração ou em execução devem ser analisados inicialmente pela chefia imediata para verificar se cabem ajustes ou encerramento regular.
+Planos já avaliados ou concluídos são bloqueados para edição no fluxo ordinário.
+Para demandas formais ou excepcionais (especialmente envolvendo planos bloqueados/avaliados), a chefia imediata deve entrar em contato via webatendimento com a equipe gestora do PGD para avaliação do caso.
 
 ## 6. Execução do Plano de Trabalho e ocorrências
 
