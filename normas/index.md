@@ -70,7 +70,23 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 
 [Consultar compilação](PORT_INST_MS)
 
-## 4. Metadados técnicos
+## 4. Orientações operacionais sobre o PETRVS
+
+### Orientações sobre o sistema PETRVS
+
+**Arquivo:** ORIENTACOES_PETRVS.md
+
+**Tipo:** Documento técnico de orientação operacional.
+
+**Objeto:** Consolida informações sobre acesso, perfis de usuários, Planos de Entregas, Planos de Trabalho, execução, ocorrências, atualização cadastral e encaminhamento de dificuldades relacionadas ao PETRVS.
+
+**Público de referência:** participantes do PGD, chefias e unidades de Gestão de Pessoas.
+
+**Temas relacionados:** acesso ao sistema; integração com SIAPE e SouGov; sincronização cadastral; perfis de acesso; chefia titular; chefia substituta; delegado; Plano de Entregas; Plano de Trabalho; pactuação; repactuação; cancelamento; afastamentos; ocorrências; mudança de chefia; movimentação de participante; Webatendimento.
+
+[Consultar orientações operacionais](ORIENTACOES_PETRVS)
+
+## 5. Metadados técnicos
 
 Arquivo complementar com informações estruturadas para identificação e recuperação dos documentos normativos, incluindo referências, assuntos, palavras-chave e relações entre normas.
 
