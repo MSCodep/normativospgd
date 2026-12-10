@@ -1,19 +1,13 @@
 INSTRUÇÃO NORMATIVA CONJUNTA SEGES-SGPRT/MGI Nº 24, DE 28 DE JULHO DE 2023
-Texto consolidado 
-
+Texto consolidado limpo para consulta
 Fonte-base: Ministério da Gestão e da Inovação em Serviços Públicos (MGI), Portal do Servidor — “IN do PGD (comparada e consolidada) - abr 2026.pdf”.  
 Atualização indicada na página oficial do MGI: 9 de abril de 2026.  
 Conferência posterior: em 10 de dezembro de 2026, a página oficial de legislação do PGD do MGI, atualizada em 28 de setembro de 2026, continuava listando a IN nº 24/2023 consolidada e as alterações pelas INs nº 21/2024, nº 20/2025 e nº 137/2026. O FAQ oficial do PGD, atualizado em 19 de novembro de 2026, também relacionava esses mesmos atos como normas vigentes.  
-
 Endereço oficial: https://www.gov.br/servidor/pt-br/assuntos/programa-de-gestao/nova-in-2023/legislacao/in-24-ajustada.pdf/view
-
 Nota editorial: este arquivo reproduz o texto da IN nº 24/2023 na redação consolidada apresentada pelo MGI, retirando as redações anteriores riscadas, os dispositivos expressamente revogados e as notas editoriais de inclusão/alteração. A numeração dos dispositivos foi preservada, inclusive quando há inciso revogado e, por isso, lacuna na sequência. No inciso III do art. 19, a conjunção final foi ajustada para ponto, exclusivamente para encerrar a enumeração após a retirada do inciso IV revogado. O conteúdo não substitui a publicação oficial nem constitui nova norma.
-
 ---
 Estabelece orientações a serem observadas pelos órgãos e entidades integrantes do Sistema de Pessoal Civil da Administração Federal - SIPEC e do Sistema de Organização e Inovação Institucional do Governo Federal - SIORG, relativas à implementação e execução do Programa de Gestão e Desempenho - PGD.
-
 O SECRETÁRIO DE GESTÃO E INOVAÇÃO, o SECRETÁRIO DE GESTÃO DE PESSOAS e o SECRETÁRIO DE RELAÇÕES DE TRABALHO, no uso das atribuições que lhes conferem o art. 15, caput, incisos VI e X, o art. 29, caput, inciso I, alínea “e”, e o art. 35-A, caput, inciso I, alíneas “a”, “b”, “c” e “e”, do Anexo I ao Decreto nº 11.437, de 17 de março de 2023, e tendo em vista o disposto no art. 16 do Decreto nº 11.072, de 17 de maio de 2022, resolvem:
-
 CAPÍTULO I
 DAS DISPOSIÇÕES GERAIS
 Objeto e âmbito de aplicação
@@ -278,7 +272,6 @@ Art. 32. Cada órgão e entidade terá o prazo de quinze meses, improrrogáveis,
 Vigência
 Art. 33. Esta Instrução Normativa Conjunta entra em vigor na data de sua publicação.
 ---
-
 ROBERTO SEARA MACHADO POJO REGO  
 Secretário de Gestão e Inovação
 JOSÉ CELSO PEREIRA CARDOSO JUNIOR  
