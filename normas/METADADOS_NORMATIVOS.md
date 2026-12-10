@@ -60,9 +60,10 @@ Os termos de busca são auxiliares de indexação e não representam necessariam
 
 ---
 
+
 ## DOCUMENTO 03 — INSTRUÇÃO NORMATIVA CONJUNTA Nº 24/2023
 
-**Arquivo:** IN_24_2023_compilada.md
+**Arquivo:** IN_24_2023_CONSOLIDADA.md
 
 **Tipo:** Instrução Normativa Conjunta
 
@@ -78,11 +79,12 @@ Os termos de busca são auxiliares de indexação e não representam necessariam
 
 **Termos de busca:** IN 24; IN 24/2023; Instrução Normativa 24; plano de trabalho; plano de entregas; TCR; avaliação do plano; execução do PGD; unidade de execução; participante; chefia; pactuação; metas; entregas.
 
-**Relações normativas:** Decreto nº 11.072/2022; IN Conjunta nº 21/2024; IN Conjunta nº 52/2023; IN Conjunta nº 137/2026.
+**Relações normativas:** Decreto nº 11.072/2022; IN Conjunta nº 21/2024; IN Conjunta nº 20/2025; IN Conjunta nº 137/2026; IN Conjunta nº 52/2023 (norma complementar).
 
-**Observação:** utilizar a versão compilada disponibilizada neste repositório, considerando as alterações incorporadas ao texto.
+**Observação:** o arquivo contém a redação consolidada da IN nº 24/2023, elaborada com base no documento comparado e consolidado disponibilizado pelo MGI, atualizado em abril de 2026. As redações anteriores substituídas e os dispositivos expressamente revogados foram retirados da versão de consulta.
 
-**Texto integral:** [IN_24_2023_compilada.md](IN_24_2023_compilada)
+**Texto integral:** [IN_24_2023_CONSOLIDADA.md](IN_24_2023_CONSOLIDADA)
+
 
 ---
 
