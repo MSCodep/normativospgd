@@ -14,13 +14,17 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 
 [Consultar texto integral](DEC_11072)
 
-### Instrução Normativa Conjunta SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023 – texto compilado
+
+### Instrução Normativa Conjunta SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023 – texto consolidado
 
 **Objeto:** Estabelece orientações para implementação e execução do PGD pelos órgãos e entidades integrantes do SIPEC e do SIORG.
 
 **Temas relacionados:** conceitos, planejamento, plano de entregas, plano de trabalho, execução, avaliação, acompanhamento e gestão por resultados.
 
-[Consultar texto integral](IN_24_2023_compilada)
+**Situação documental:** texto consolidado com as alterações posteriores incorporadas e sem as redações expressamente revogadas.
+
+[Consultar texto integral](IN_24_2023_CONSOLIDADA)
+
 
 ## 2. Normas complementares e alterações
 
