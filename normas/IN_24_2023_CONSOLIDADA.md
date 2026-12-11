@@ -1,6 +1,6 @@
 # INSTRUÇÃO NORMATIVA CONJUNTA SEGES-SGPRT/MGI Nº 24, DE 28 DE JULHO DE 2023
 
-## Texto consolidado limpo para consulta
+## Texto consolidado para consulta
 
 **Fonte-base:** Ministério da Gestão e da Inovação em Serviços Públicos (MGI), Portal do Servidor — “IN do PGD (comparada e consolidada) - abr 2026.pdf”.  
 **Atualização indicada na página oficial do MGI:** 9 de abril de 2026.  
