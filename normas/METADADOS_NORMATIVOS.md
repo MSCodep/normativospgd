@@ -62,7 +62,7 @@ Os termos de busca são auxiliares de indexação e não representam necessariam
 
 ## DOCUMENTO 03 — INSTRUÇÃO NORMATIVA CONJUNTA Nº 24/2023
 
-**Arquivo:** IN_24_2023_CONSOLIDADA.md
+**Arquivo:** IN_24_2023_compilada.md
 
 **Tipo:** Instrução Normativa Conjunta
 
@@ -78,11 +78,11 @@ Os termos de busca são auxiliares de indexação e não representam necessariam
 
 **Termos de busca:** IN 24; IN 24/2023; Instrução Normativa 24; plano de trabalho; plano de entregas; TCR; avaliação do plano; execução do PGD; unidade de execução; participante; chefia; pactuação; metas; entregas.
 
-**Relações normativas:** Decreto nº 11.072/2022; IN Conjunta nº 21/2024; IN Conjunta nº 20/2025; IN Conjunta nº 137/2026; IN Conjunta nº 52/2023.
+**Relações normativas:** Decreto nº 11.072/2022; IN Conjunta nº 21/2024; IN Conjunta nº 20/2025; IN Conjunta nº 52/2023; IN Conjunta nº 137/2026. As alterações promovidas pela IN nº 20/2025 estão incorporadas ao texto consolidado da IN nº 24/2023.
 
-**Observação:** texto consolidado com base no documento comparado e consolidado disponibilizado pelo MGI, atualizado em abril de 2026. As redações anteriores substituídas e os dispositivos expressamente revogados foram retirados desta versão de consulta.
+**Observação:** utilizar a versão compilada disponibilizada neste repositório, considerando as alterações incorporadas ao texto.
 
-**Texto integral:** [IN_24_2023_CONSOLIDADA.md](IN_24_2023_CONSOLIDADA)
+**Texto integral:** [IN_24_2023_compilada.md](IN_24_2023_compilada)
 
 ---
 
@@ -212,6 +212,38 @@ Os termos de busca são auxiliares de indexação e não representam necessariam
 5. Quando não houver informação suficiente para responder a uma dúvida operacional, encaminhar o usuário ao Webatendimento PETRVS/PGD.
 6. Não utilizar este documento isoladamente como fundamento para interpretação ou resposta sobre regras jurídicas do PGD.
 
+---
+
+## DOCUMENTO 09 — GUIA GERAL DO PGD NA ADMINISTRAÇÃO PÚBLICA FEDERAL
+
+**Arquivo:** GUIA_GERAL_PGD_APF.md
+
+**Tipo:** Documento técnico explicativo complementar — não normativo.
+
+**Âmbito temático:** Administração Pública Federal direta, autárquica e fundacional, observadas as regras específicas de cada vínculo e a regulamentação dos respectivos órgãos e entidades.
+
+**Objeto:** Reúne explicações gerais sobre o Programa de Gestão e Desempenho para apoiar a recuperação contextual de informações pelo chatbot institucional. O documento organiza temas recorrentes e aponta os principais referenciais normativos, sem substituir os textos oficiais.
+
+**Temas:** finalidade e âmbito do PGD; agentes públicos que podem participar; seleção; prioridades; estágio probatório; movimentação; modalidades presencial e teletrabalho; regimes parcial e integral; Plano de Entregas; Plano de Trabalho; Termo de Ciência e Responsabilidade; acompanhamento; avaliação; frequência e comparecimento; afastamentos; benefícios; adicionais; diárias e passagens; teletrabalho com residência no exterior; desligamento; retorno ao trabalho presencial; governança; responsabilidades; transparência.
+
+**Termos de busca:** guia geral PGD; regras gerais do PGD; PGD Administração Pública Federal; PGD APF; quem pode participar do PGD; elegibilidade; seleção de participantes; prioridade no PGD; estágio probatório; primeiro ano; segundo ano; terceiro ano; movimentação; teletrabalho parcial; teletrabalho integral; modalidade presencial; regime de execução; Plano de Entregas; Plano de Trabalho; TCR; avaliação do PGD; frequência; comparecimento presencial; afastamento; licença; auxílio-transporte; adicional noturno; adicional ocupacional; serviço extraordinário; diárias; passagens; teletrabalho no exterior; residência no exterior; retorno ao Brasil; desligamento do PGD; governança; gestão por resultados.
+
+**Relações normativas:** Decreto nº 11.072/2022; IN Conjunta nº 24/2023 e alterações posteriores, especialmente IN Conjunta nº 21/2024, IN Conjunta nº 20/2025 e IN Conjunta nº 137/2026; IN Conjunta nº 52/2023; resoluções vigentes do Comitê Executivo do PGD (CPGD/MGI); atos específicos do Ministério da Saúde, quando aplicáveis.
+
+**Relações temáticas:** complementa a recuperação dos documentos normativos gerais e institucionais. Não altera, consolida ou substitui qualquer ato normativo.
+
+**Orientações de utilização:**
+1. Utilizar o guia como material auxiliar de contextualização e localização de temas.
+2. Para fundamentar respostas jurídicas, consultar o texto integral do dispositivo normativo vigente.
+3. Diferenciar as regras gerais da Administração Pública Federal das regras específicas do Ministério da Saúde.
+4. Não tratar explicações do guia como transcrição literal de norma.
+5. Não utilizar o guia isoladamente para concluir sobre direitos, deveres, exceções, prazos ou condições de participação.
+6. Quando houver divergência entre o guia e o texto normativo vigente, prevalece o ato normativo aplicável.
+7. Para procedimentos do sistema PETRVS, utilizar o documento operacional próprio, e não deduzir funcionalidades a partir deste guia.
+
+**Texto integral:** [GUIA_GERAL_PGD_APF.md](GUIA_GERAL_PGD_APF)
+
+---
 
 ## REGRAS DE UTILIZAÇÃO DOS METADADOS
 
@@ -223,3 +255,5 @@ Os termos de busca são auxiliares de indexação e não representam necessariam
 6. Para regras específicas de unidades, consultar a portaria correspondente dentro da compilação PORT_INST_MS.md.
 7. Quando não houver informação suficiente nos documentos disponíveis, informar a limitação e não inventar procedimentos, prazos ou competências.
 8. Sempre que possível, indicar o número do ato, artigo, parágrafo e inciso que fundamentam a resposta.
+9. O guia geral do PGD e as orientações operacionais do PETRVS são documentos técnicos auxiliares, não atos normativos.
+10. Não utilizar o guia geral como substituto dos textos oficiais nem como fundamento isolado para respostas jurídicas.
