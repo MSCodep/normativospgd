@@ -1,30 +1,84 @@
+
+
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- Índice da base normativa -->
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/</loc>
   </url>
+
+  <!-- Normas gerais e complementares -->
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/DEC_11072.html</loc>
   </url>
   <url>
-    <loc>https://mscodep.github.io/normativospgd/normas/GM_3699_2022.html</loc>
-  </url>
-  <url>
-    <loc>https://mscodep.github.io/normativospgd/normas/IN_137_2026.html</loc>
+    <loc>https://mscodep.github.io/normativospgd/normas/IN_24_2023_CONSOLIDADA.html</loc>
   </url>
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/IN_21_2024.html</loc>
   </url>
   <url>
-    <loc>https://mscodep.github.io/normativospgd/normas/IN_24_2023_compilada.html</loc>
-  </url>
-  <url>
     <loc>https://mscodep.github.io/normativospgd/normas/IN_52_2023.html</loc>
   </url>
   <url>
+    <loc>https://mscodep.github.io/normativospgd/normas/IN_137_2026.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/normas/GM_3699_2022.html</loc>
+  </url>
+
+  <!-- Índice das portarias instituidoras -->
+  <url>
     <loc>https://mscodep.github.io/normativospgd/normas/PORT_INST_MS.html</loc>
   </url>
+
+  <!-- Portarias instituidoras individuais -->
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_CONJUR_04_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_DENASUS_01_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_GM_5660_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_INCA_394_2025.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_INC_140_2025.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_INTO_598_2025.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_SAES_2209_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_SAPS_109_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_SE_598_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_SECTICS_01_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_SEIDIGI_01_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_SESAI_153_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_SGTES_21_2024.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/portarias_instituidoras/PORT_SVSA_96_2024.html</loc>
+  </url>
+
+  <!-- Documentos técnicos -->
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/ORIENTACOES_PETRVS.html</loc>
   </url>
@@ -36,3 +90,5 @@
   </url>
 
 </urlset>
+```
+
