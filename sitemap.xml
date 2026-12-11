@@ -1,42 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-<url>
-  <loc>https://mscodep.github.io/normativospgd/normas/ORIENTACOES_PETRVS.html</loc>
-</url>
-  
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/</loc>
   </url>
-
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/DEC_11072.html</loc>
   </url>
-
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/GM_3699_2022.html</loc>
   </url>
-
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/IN_137_2026.html</loc>
   </url>
-
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/IN_21_2024.html</loc>
   </url>
-
   <url>
-    <loc>https://mscodep.github.io/normativospgd/normas/IN_24_2023_CONSOLIDADA.html</loc>
+    <loc>https://mscodep.github.io/normativospgd/normas/IN_24_2023_compilada.html</loc>
   </url>
-
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/IN_52_2023.html</loc>
   </url>
-
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/PORT_INST_MS.html</loc>
   </url>
-
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/normas/ORIENTACOES_PETRVS.html</loc>
+  </url>
+  <url>
+    <loc>https://mscodep.github.io/normativospgd/normas/GUIA_GERAL_PGD_APF.html</loc>
+  </url>
   <url>
     <loc>https://mscodep.github.io/normativospgd/normas/METADADOS_NORMATIVOS.html</loc>
   </url>
