@@ -547,3 +547,42 @@ Secretário de Gestão de Pessoas
 
 **JOSÉ LOPEZ FEIJÓO**  
 Secretário de Gestão de Pessoas e de Relações de Trabalho
+
+
+---
+
+## NOTA EXPLICATIVA PARA CONSULTA DO CHATBOT
+**Esta nota é complementar e não integra o texto oficial da Instrução Normativa.**
+
+### Aplicação temporal do art. 32
+
+O art. 32 contém disposições transitórias relativas à adequação dos Programas de Gestão e Desempenho às regras estabelecidas pela Instrução Normativa Conjunta nº 24/2023.
+
+**Caput — Prazo de adaptação**
+
+A redação vigente do caput, dada pela Instrução Normativa Conjunta nº 21/2024, estabeleceu prazo de quinze meses, contado da publicação da IN nº 24/2023, para que os órgãos e entidades adequassem seus programas.
+
+Considerando a publicação em 31 de julho de 2023, esse prazo já se encerrou. Portanto, não deve ser apresentado pelo chatbot como prazo ainda disponível para adequação.
+
+**§ 1º — Consequência do descumprimento**
+
+O dispositivo estabelece que o PGD em desacordo com a IN, após o decurso do prazo de adaptação, será considerado revogado.
+
+A aplicação dessa disposição a um órgão ou entidade específico exige verificar a situação do respectivo Programa e os atos institucionais posteriores. O chatbot não deve afirmar automaticamente que o PGD de determinado órgão foi revogado apenas com base no art. 32.
+
+**§ 2º — Reestruturações administrativas**
+
+O dispositivo trata especificamente dos órgãos e entidades afetados por reestruturações administrativas, prevendo a manutenção dos programas na nova estrutura por doze meses ou até a edição de novos atos pelas autoridades competentes.
+
+Sua aplicação depende da situação concreta da reestruturação e dos atos posteriormente publicados. Não deve ser apresentada como prazo geral aplicável a todos os participantes do PGD.
+
+### Orientação para o assistente virtual
+
+Ao responder dúvidas relacionadas ao art. 32, o assistente deverá:
+
+- Diferenciar disposições transitórias de regras permanentes do PGD.
+- Não apresentar o prazo de quinze meses como prazo atualmente aberto.
+- Não presumir a revogação de um programa específico sem verificar os atos institucionais correspondentes.
+- Não generalizar a regra de reestruturação administrativa.
+- Informar a limitação quando não houver documentação suficiente para determinar a situação de um órgão ou entidade.
+
