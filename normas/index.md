@@ -1,3 +1,5 @@
+
+
 # BASE DE NORMATIVOS DO PROGRAMA DE GESTÃO E DESEMPENHO – PGD
 
 ## Ministério da Saúde
@@ -72,15 +74,17 @@ Este catálogo reúne normas gerais do Programa de Gestão e Desempenho (PGD), n
 
 [Consultar texto integral](GM_3699_2022)
 
-### Compilação de portarias instituidoras do PGD nas unidades do Ministério da Saúde
+### Índice de portarias instituidoras do PGD nas unidades do Ministério da Saúde
 
 **Arquivo:** PORT_INST_MS.md
 
-**Objeto:** Reúne atos que estabelecem procedimentos gerais e instituem o PGD em unidades específicas do Ministério da Saúde.
+**Objeto:** Apresenta o índice dos atos que instituem ou estabelecem procedimentos específicos do PGD em unidades do Ministério da Saúde. Cada portaria possui arquivo individual na pasta `portarias_instituidoras/`.
 
 **Temas relacionados:** regras locais, modalidades, participação, competências das chefias, pactuação e acompanhamento dos planos de trabalho.
 
-[Consultar compilação](PORT_INST_MS)
+**Orientação de consulta:** utilizar o índice para localizar o ato correspondente à unidade e consultar o respectivo arquivo individual para identificar as regras e os dispositivos aplicáveis.
+
+[Consultar índice de portarias instituidoras](PORT_INST_MS)
 
 ## 4. Orientações operacionais sobre o PETRVS
 
@@ -125,3 +129,4 @@ Arquivo complementar com informações estruturadas para identificação e recup
 Os documentos devem ser interpretados em conjunto, observando-se a hierarquia normativa, as alterações posteriores e o âmbito de aplicação de cada ato.
 
 O guia geral e as orientações operacionais são documentos técnicos de apoio, não atos normativos. Não devem ser utilizados isoladamente como fundamento jurídico. Em caso de dúvida sobre a vigência ou aplicação de determinada disposição, deve-se identificar o dispositivo específico e verificar suas alterações posteriores.
+
