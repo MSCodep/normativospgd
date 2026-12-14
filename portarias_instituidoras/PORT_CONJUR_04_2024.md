@@ -24,15 +24,6 @@ normas_referenciadas:
   - "Portaria GM/MS nº 3.699, de 30 de setembro de 2022"
   - "Portaria GM/MS nº 5.359, de 13 de setembro de 2024"
 ultima_conferencia: "2026-12-14"
-observacoes_auditoria: >
-  O nº 136 do nome do arquivo PDF original refere-se à Edição Extraordinária do Boletim de Serviço (Ano 39, nº 136), não ao número da portaria (nº 04); verificar e excluir eventuais duplicatas com sufixo "_3" na base ativa.
-  Removidos cabeçalhos/paginação do BS e o aviso editorial "DEVOLUÇÃO DE MATÉRIAS" (Portaria SE nº 81/2001, DOU nº 134-E/2001, contatos da Equipe do BSE e sigla BSQ).
-  Confirmar a remoção da Portaria CONJUR/MS nº 2, de 7 de novembro de 2022 (revogada), da base ativa do Copilot.
-  O art. 8º, II, "a" remete a um Anexo III (relatório gerencial) ausente no PDF recebido.
-  No item 6, "a" do Anexo, a camada de texto do PDF omite a palavra "horas" ("em até duas: primeira tentativa;"); restituída por contexto evidente em face das alíneas "b" ("três horas") e "c" ("quatro horas"), pendente de conferência visual no PDF original.
-  O item 3 do Anexo contém apenas opções de regime de execução (integral/parcial), sem campo específico para modalidade (presencial/teletrabalho).
-  Pontos de atenção para leitura integrada com as normas superiores: (1) o art. 2º, § 2º não separa o limite de vagas por modalidade (art. 6º, III, da IN Conjunta SEGES-SGPRT/MGI nº 24/2023); (2) não cita expressamente as INs Conjuntas nº 24/2023 e nº 52/2023 nem o SIORG; (3) o art. 4º, § 2º (72h, ressalvado teletrabalho integral no exterior) e o item 4 do Anexo (prazo inferior a 72h em casos excepcionais justificados) devem ser lidos em conjunto; (4) o art. 6º adota nota de 0 a 10 sem correspondência explícita com a escala oficial de 5 níveis (arts. 21, § 1º, e 30 da IN Conjunta nº 24/2023); e (5) o Anexo não reproduz integralmente a cláusula literal de ciência sobre livre divulgação do telefone (art. 15, V, "d", da IN Conjunta nº 24/2023).
-  Falhas de OCR (fórmulas nos §§ 1º e 2º do art. 2º, art. 3º e § 4º do art. 6º, quebra da alínea "c" do art. 8º, I, caracteres gregos em "ΑΝΕΧΟ", parêntese ausente no item 3 do Anexo), acentuação, crase, ordinal (nº), caixa de marcas ("Teams", "WhatsApp", "Outlook") e espaçamento foram normalizados sem alteração de mérito.
 ---
 
 # Portaria CONJUR/MS nº 04, de 31 de outubro de 2024
