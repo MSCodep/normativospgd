@@ -1,4 +1,17 @@
+---
+id_documento: "GUIA_GERAL_PGD_APF"
+arquivo: "GUIA_GERAL_PGD_APF.md"
+title: "Guia Geral do PGD na Administração Pública Federal"
+orgao: "Ministério da Saúde (MS)"
+tipo_documento: "Documento técnico explicativo complementar — não normativo"
+tema: "Programa de Gestão e Desempenho (PGD)"
+status: "Vigente"
+ultima_conferencia: "2026-12-14"
+---
+
 # PROGRAMA DE GESTÃO E DESEMPENHO (PGD) — ORIENTAÇÕES GERAIS DA ADMINISTRAÇÃO PÚBLICA FEDERAL
+
+> **Aviso de uso:** documento técnico explicativo complementar — **não normativo**. Não substitui atos normativos oficiais, a regulamentação específica do Ministério da Saúde nem deve ser utilizado isoladamente como fundamento jurídico.
 
 ## 1. Finalidade e âmbito de aplicação
 
@@ -16,19 +29,19 @@ O marco normativo geral do PGD é composto, principalmente, pelos seguintes atos
 
 ### 2.1. Normas gerais
 
-- **Decreto nº 11.072, de 17 de maio de 2022:** dispõe sobre o Programa de Gestão e Desempenho na Administração Pública Federal direta, autárquica e fundacional.
-- **Instrução Normativa Conjunta SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023:** estabelece orientações, critérios e procedimentos gerais para implementação e execução do PGD. Deve ser consultada em sua redação consolidada e atualizada.
-- **Instrução Normativa Conjunta SGP-SRT-SEGES/MGI nº 52, de 21 de dezembro de 2023:** estabelece regras de gestão de pessoas relacionadas ao PGD.
+- **[Decreto nº 11.072, de 17 de maio de 2022](DEC_11072.html):** dispõe sobre o Programa de Gestão e Desempenho na Administração Pública Federal direta, autárquica e fundacional.
+- **[Instrução Normativa Conjunta SEGES-SGPRT/MGI nº 24, de 28 de julho de 2023](IN_24_2023_CONSOLIDADA.html):** estabelece orientações, critérios e procedimentos gerais para implementação e execução do PGD. Deve ser consultada em sua redação consolidada e atualizada.
+- **[Instrução Normativa Conjunta SGP-SRT-SEGES/MGI nº 52, de 21 de dezembro de 2023](IN_52_2023.html):** estabelece regras de gestão de pessoas relacionadas ao PGD.
 
 ### 2.2. Alterações da Instrução Normativa nº 24/2023
 
 A redação vigente da IN Conjunta nº 24/2023 incorpora alterações promovidas, entre outros, pelos seguintes atos:
 
 - **IN Conjunta nº 21, de 16 de julho de 2024;**
-- **IN Conjunta nº 20, de 21 de janeiro de 2025;**
+- **IN Conjunta nº 20/2025;**
 - **IN Conjunta nº 137, de 8 de abril de 2026.**
 
-A consulta sobre uma regra específica deve considerar a redação consolidada da IN nº 24/2023, e não apenas o texto original ou uma de suas normas modificadoras isoladamente.
+A consulta sobre uma regra específica deve considerar a redação consolidada da [IN nº 24/2023](IN_24_2023_CONSOLIDADA.html), e não apenas o texto original ou uma de suas normas modificadoras isoladamente.
 
 ### 2.3. Resoluções do Comitê Executivo do PGD
 
@@ -109,7 +122,7 @@ Entre as situações contempladas estão:
 - Pessoas acometidas por determinadas doenças graves previstas na legislação;
 - Pessoas gestantes;
 - Pessoas lactantes de criança de até dois anos;
-- Mulheres e homens em situação de violência doméstica e familiar, nas condições previstas na norma.
+- Mulheres, e homens que estejam em relação homoafetiva, em situação de violência doméstica e familiar, nas condições previstas na norma.
 
 A prioridade não significa participação automática nem dispensa o cumprimento dos requisitos gerais do programa. Deve ser aplicada conforme as regras de seleção e as condições institucionais.
 
@@ -121,7 +134,7 @@ Durante o primeiro ano do estágio probatório, o servidor não pode ser selecio
 
 No segundo e no terceiro anos, a autoridade competente do órgão ou entidade pode estabelecer restrições ou vedar o teletrabalho, conforme as condições previstas no ato de instituição do PGD.
 
-As exceções previstas no art. 10, § 4º, da IN nº 24/2023 devem ser observadas em sua redação vigente. Elas abrangem situações específicas relacionadas a:
+As exceções previstas no art. 10, § 4º, da [IN nº 24/2023](IN_24_2023_CONSOLIDADA.html) devem ser observadas em sua redação vigente: segundo o dispositivo, **poderão ser dispensadas** das restrições ali tratadas as pessoas enquadradas em situações específicas relacionadas a:
 
 - Pessoas com deficiência;
 - Pessoas com dependentes com deficiência;
@@ -130,27 +143,27 @@ As exceções previstas no art. 10, § 4º, da IN nº 24/2023 devem ser observad
 - Pessoas gestantes;
 - Pessoas lactantes de criança de até dois anos;
 - Contratados temporários regidos pela Lei nº 8.745/1993;
-- Mulheres e homens em situação de violência doméstica e familiar, nas condições previstas na norma.
+- Mulheres, e homens que estejam em relação homoafetiva, em situação de violência doméstica e familiar, nas condições previstas na norma.
 
-Essas exceções devem ser interpretadas conforme os requisitos e os efeitos expressamente estabelecidos no dispositivo legal. Não devem ser ampliadas por analogia.
+A expressão "poderão ser dispensadas" indica possibilidade sujeita aos requisitos e efeitos expressamente estabelecidos no dispositivo legal — não se trata de dispensa automática, nem deve ser ampliada por analogia.
 
 ### 4.3. Movimentação entre órgãos e entidades
 
-A IN nº 24/2023 estabelece, como regra geral, período de seis meses de permanência no órgão ou entidade de destino antes da possibilidade de seleção para teletrabalho, conforme as condições do art. 10, § 3º.
+A [IN nº 24/2023](IN_24_2023_CONSOLIDADA.html) estabelece, como regra geral, período de seis meses de permanência no órgão ou entidade de destino antes da possibilidade de seleção para teletrabalho, conforme as condições do art. 10, § 3º.
 
 A regra deve ser aplicada considerando o tipo de movimentação e as exceções previstas na legislação.
 
-A IN nº 137/2026 incluiu hipóteses específicas em que o período de espera pode ser dispensado, entre elas situações relacionadas a:
+A IN nº 137/2026 incluiu hipóteses específicas em que o período de espera pode ser dispensado (art. 10, § 5º, da IN nº 24/2023), entre elas situações relacionadas a:
 
 - Cessão de agentes públicos para composição de conselhos ou colegiados;
-- Movimentação entre órgãos ou entidades e empresas públicas com acordo de cooperação administrativa para essa finalidade;
+- Movimentação entre órgãos ou entidades e empresas públicas com acordo de cooperação administrativa para essa finalidade *(observar os requisitos e limites expressos do art. 10, § 5º, inciso II, da [IN nº 24/2023 consolidada](IN_24_2023_CONSOLIDADA.html))*;
 - Movimentação para cumprimento de decisão judicial ou de órgão de controle;
-- Movimentação para o ColaboraGov;
+- Movimentação para o ColaboraGov *(observar os requisitos e limites expressos do art. 10, § 5º, inciso IV, da [IN nº 24/2023 consolidada](IN_24_2023_CONSOLIDADA.html))*;
 - Retorno ao órgão ou entidade de origem.
 
 A Resolução CPGD/MGI nº 4/2025 também trata de situação específica de alteração de lotação decorrente de mudança na estrutura administrativa de órgãos e entidades da Administração Pública Federal autárquica e fundacional.
 
-As exceções não devem ser tratadas como dispensa geral da regra de permanência. É necessário identificar a hipótese concreta e verificar os requisitos do dispositivo aplicável.
+As exceções não devem ser tratadas como dispensa geral da regra de permanência. É necessário identificar a hipótese concreta e verificar os requisitos e limites literais do dispositivo aplicável — especialmente nos incisos II e IV do art. 10, § 5º — diretamente no texto consolidado da IN nº 24/2023.
 
 ## 5. Modalidades e regimes de execução
 
@@ -266,7 +279,7 @@ A reavaliação deve considerar os argumentos apresentados e os registros dispon
 
 Os resultados da avaliação podem subsidiar processos de gestão de desempenho, observada a legislação aplicável.
 
-A IN nº 52/2023 trata de aspectos relacionados à utilização da avaliação do PGD nos processos de gestão de pessoas e à política de consequências.
+A [IN nº 52/2023](IN_52_2023.html) trata de aspectos relacionados à utilização da avaliação do PGD nos processos de gestão de pessoas e à política de consequências.
 
 A aplicação de consequências deve respeitar os critérios normativos e os procedimentos institucionais. Não se deve presumir consequência automática sem verificar a hipótese e a regra aplicável.
 
@@ -307,7 +320,7 @@ O tratamento de cada parcela deve observar o vínculo jurídico do agente públi
 
 ### 9.1. Auxílio-transporte
 
-O auxílio-transporte deve ser analisado conforme a legislação específica do benefício e as condições de deslocamento efetivamente realizadas.
+O auxílio-transporte deve ser analisado conforme a legislação específica do benefício e as condições de deslocamento efetivamente realizadas, observando-se o disposto no **art. 10 da [IN Conjunta nº 52/2023](IN_52_2023.html)** e a regulamentação referenciada pela norma (incluindo a **IN nº 207/2019**).
 
 A participação no PGD não autoriza concluir, de forma genérica, que o benefício será sempre mantido, suspenso ou pago proporcionalmente.
 
@@ -324,7 +337,7 @@ O Decreto nº 11.072/2022 veda o pagamento ao participante em teletrabalho no re
 
 A vedação expressamente prevista no Decreto refere-se ao teletrabalho em regime de execução integral.
 
-Nas demais situações, a análise deve considerar as condições reais de exposição, a legislação específica e as regras aplicáveis à parcela. Não se deve presumir pagamento ou supressão automática.
+Nas demais situações, além das condições reais de exposição e da legislação específica aplicável à parcela, deve-se observar o disposto no **art. 8º, §§ 1º e 2º, da [IN Conjunta nº 52/2023](IN_52_2023.html)**, que trata da exigência de exposição mínima a metade da carga horária e da apuração mediante plano mensal, nos termos literais do dispositivo vigente. Não se deve presumir pagamento ou supressão automática.
 
 ### 9.3. Adicional noturno
 
@@ -360,7 +373,7 @@ O participante em teletrabalho que resida em localidade diversa da sede do órg�
 
 O teletrabalho com residência no exterior possui regras específicas e não se confunde com a autorização ordinária de teletrabalho no território nacional.
 
-A autorização depende do atendimento cumulativo dos requisitos previstos no art. 12 do Decreto nº 11.072/2022 e das disposições complementares da IN nº 24/2023.
+A autorização depende do atendimento cumulativo dos requisitos previstos no art. 12 do [Decreto nº 11.072/2022](DEC_11072.html) e das disposições complementares da [IN nº 24/2023](IN_24_2023_CONSOLIDADA.html).
 
 ### 10.1. Requisitos gerais
 
@@ -392,7 +405,7 @@ A hipótese deve corresponder exatamente à previsão legal. Não se deve amplia
 
 O Decreto também admite hipóteses específicas de teletrabalho no exterior para empregados públicos, desde que atendidas as condições previstas no próprio art. 12.
 
-Entre as situações contempladas estão empregados de empresas públicas em exercício na Administração Pública Federal direta, autárquica ou fundacional, em cargo em comissão e com autorização da entidade de origem, além de empregados do quadro permanente da Administração Pública Federal direta, autárquica ou fundacional, observadas as condições normativas.
+Entre as situações contempladas estão empregados de estatais em exercício na Administração Pública Federal direta, autárquica ou fundacional, em cargo em comissão e com autorização da entidade de origem (art. 12, § 5º, I, do [Decreto nº 11.072/2022](DEC_11072.html)), além de empregados do quadro permanente da Administração Pública Federal direta, autárquica ou fundacional, observadas as condições normativas.
 
 A autorização não é automática e depende da análise do vínculo e do enquadramento legal.
 
@@ -523,15 +536,15 @@ Este documento tem finalidade de apoio à recuperação de informações gerais 
 Ao responder dúvidas, o assistente virtual deve:
 
 1. Priorizar o texto vigente dos normativos oficiais e considerar suas alterações posteriores.
-2. Utilizar a redação consolidada da IN Conjunta nº 24/2023 como referência principal para as regras gerais de implementação e execução do PGD.
-3. Consultar a IN Conjunta nº 52/2023 para questões específicas de gestão de pessoas.
+2. Utilizar a redação consolidada da [IN Conjunta nº 24/2023](IN_24_2023_CONSOLIDADA.html) como referência principal para as regras gerais de implementação e execução do PGD.
+3. Consultar a [IN Conjunta nº 52/2023](IN_52_2023.html) para questões específicas de gestão de pessoas.
 4. Considerar as resoluções vigentes do Comitê Executivo do PGD quando o assunto estiver abrangido por elas.
-5. Diferenciar regras gerais da Administração Pública Federal das regras específicas do Ministério da Saúde.
+5. Diferenciar regras gerais da Administração Pública Federal das regras específicas do Ministério da Saúde ([`GM_3699_2022.md`](GM_3699_2022.html) e [`INDEX_PGD_VIGENTES.md`](INDEX_PGD_VIGENTES.html)).
 6. Não presumir que uma regra geral resolve, por si só, uma questão de procedimento interno do Ministério da Saúde.
 7. Não inventar prazos, percentuais, requisitos, permissões, exceções ou consequências.
 8. Não utilizar dispositivos revogados, normas superadas ou prazos de transição já encerrados como fundamento de orientação atual.
 9. Quando houver alteração normativa, aplicar a redação vigente e não reproduzir a regra anterior como se ainda estivesse em vigor.
-10. Quando a pergunta envolver procedimento operacional do PETRVS, consultar exclusivamente os documentos operacionais autorizados na base de conhecimento.
+10. Quando a pergunta envolver procedimento operacional do PETRVS, consultar exclusivamente os documentos operacionais autorizados na base de conhecimento (como [`ORIENTACOES_PETRVS.md`](ORIENTACOES_PETRVS.html)).
 11. Quando a informação operacional não estiver documentada ou for insuficiente, encaminhar o usuário ao Webatendimento PETRVS/PGD do Ministério da Saúde.
 12. Quando não houver elementos suficientes para uma conclusão jurídica ou funcional, informar a limitação e indicar a necessidade de análise pela unidade competente.
 
@@ -557,29 +570,40 @@ O assistente deve informar de maneira clara quando não encontrar fundamento suf
 
 ---
 
-## 15. Fontes oficiais para consulta
+## 15. Fontes oficiais e documentos da base
+
+### Documentos disponíveis nesta base (raiz)
+
+- [`DEC_11072.md`](DEC_11072.html) — Decreto nº 11.072, de 17 de maio de 2022
+- [`IN_24_2023_CONSOLIDADA.md`](IN_24_2023_CONSOLIDADA.html) — IN Conjunta nº 24/2023 (texto consolidado)
+- [`IN_52_2023.md`](IN_52_2023.html) — IN Conjunta nº 52/2023
+- [`GM_3699_2022.md`](GM_3699_2022.html) — Portaria GM/MS nº 3.699/2022 (consolidada)
+- [`INDEX_PGD_VIGENTES.md`](INDEX_PGD_VIGENTES.html) — Índice consolidado das 14 portarias instituidoras vigentes no Ministério da Saúde
+- [`ORIENTACOES_PETRVS.md`](ORIENTACOES_PETRVS.html) — Orientações operacionais do sistema PETRVS
+
+### Fontes oficiais externas
 
 As fontes abaixo devem ser utilizadas para verificar a redação vigente e eventuais alterações normativas.
 
 **Portal do Servidor — Legislação do PGD**
 
-https://www.gov.br/servidor/pt-br/assuntos/programa-de-gestao/nova-in-2023/legislacao/legislacao
+[https://www.gov.br/servidor/pt-br/assuntos/programa-de-gestao/nova-in-2023/legislacao/legislacao](https://www.gov.br/servidor/pt-br/assuntos/programa-de-gestao/nova-in-2023/legislacao/legislacao)
 
 **Portal do Servidor — Perguntas e Respostas sobre o PGD**
 
-https://www.gov.br/servidor/pt-br/assuntos/programa-de-gestao/nova-in-2023/faq
+[https://www.gov.br/servidor/pt-br/assuntos/programa-de-gestao/nova-in-2023/faq](https://www.gov.br/servidor/pt-br/assuntos/programa-de-gestao/nova-in-2023/faq)
 
 **Ministério da Saúde — Legislação do PGD**
 
-https://www.gov.br/saude/pt-br/acesso-a-informacao/servidores/pgd/legislacao/
+[https://www.gov.br/saude/pt-br/acesso-a-informacao/servidores/pgd/legislacao/](https://www.gov.br/saude/pt-br/acesso-a-informacao/servidores/pgd/legislacao/)
 
 **Decreto nº 11.072/2022 — Presidência da República**
 
-https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11072.htm
+[https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11072.htm](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11072.htm)
 
 **Webatendimento PETRVS/PGD — Ministério da Saúde**
 
-https://webatendimento.saude.gov.br/faq/petrvs
+[https://webatendimento.saude.gov.br/faq/petrvs](https://webatendimento.saude.gov.br/faq/petrvs)
 
 ---
 
