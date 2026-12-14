@@ -132,6 +132,18 @@ A SECRETÁRIA DE VIGILÂNCIA EM SAÚDE E AMBIENTE DO MINISTÉRIO DA SAÚDE, no u
 - **III -** da vedação de utilização de terceiros para a execução dos trabalhos acordados como parte das metas; e
 - **IV -** do dever de observar as disposições constantes da Lei nº 13.709, de 14 de agosto de 2018, "Lei Geral de Proteção de Dados Pessoais - LGPD", no que couber, e as orientações da Portaria SEDGG/ME nº 15.543, de 2 de julho de 2020, que divulga o Manual de Conduta do Agente Público Civil do Poder Executivo Federal.
 
+### 4 - Modalidade
+
+- [ ] Presencial
+- [ ] Teletrabalho
+
+### 5 - Regime de execução
+
+- [ ] Regime de execução integral
+- [ ] Regime de execução parcial
+
+**6 -** O prazo de antecedência para convocação presencial, quando necessário, será de 72 (setenta e duas) horas, havendo possibilidade de convocação em tempo inferior em casos excepcionais por necessidade de serviço e devidamente justificado.
+
 ### Assinaturas
 
 - Assinatura do participante
