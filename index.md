@@ -1,6 +1,8 @@
 ---
-title: Base de Normativos do Programa de Gestão e Desempenho (PGD) — Ministério da Saúde
+title: "Normativos PGD — Ministério da Saúde"
+description: "Repositório de normas vigentes do PGD no Ministério da Saúde: Decreto 11.072/2022, INs 24 e 52/2023, portarias instituidoras e guias do PETRVS."
 ---
+
 
 # Base de Normativos do Programa de Gestão e Desempenho (PGD) — Ministério da Saúde
 
