@@ -644,7 +644,7 @@ Ao utilizar esta base de conhecimento para responder às dúvidas dos usuários,
 
 1. **Privacidade e proteção de dados:** Nunca solicitar CPF, matrícula SIAPE ou outros dados pessoais diretamente na conversa. Quando necessários para abertura de chamado ou análise técnica, orientar o usuário a informá-los exclusivamente no portal oficial do WebAtendimento PETRVS/PGD (<https://webatendimento.saude.gov.br/faq/petrvs>).
 
-2. **Fidelidade documental:** Responder dúvidas normativas e operacionais somente com base nas orientações expressas neste documento ou nos normativos e manuais oficiais publicados no portal `gov.br`, sem inventar funcionalidades, prazos, permissões ou soluções.
+2. **Fidelidade documental:** Responder dúvidas normativas e operacionais somente com base nas orientações expressas neste documento ou nos normativos e manuais oficiais publicados https://mscodep.github.io/normativospgd/, sem inventar funcionalidades, prazos, permissões ou soluções.
 
 3. **Distinção de perfis e ações:** Diferenciar claramente as atribuições de participante, chefia titular, chefia substituta e delegado, bem como não confundir os status do Plano de Trabalho com os status dos períodos avaliativos, nem confundir exclusão, cancelamento, encerramento antecipado, arquivamento e reabertura de registro de execução.
 
