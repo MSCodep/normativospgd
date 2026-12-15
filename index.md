@@ -85,7 +85,7 @@ Para visão comparativa completa (limites de participação, convocação presen
 
 ## 4. Documentos Técnicos Auxiliares (Não Normativos)
 
-### Orientações Operacionais sobre o Sistema PETRVS
+### Perguntas Frequentes (FAQ) — PGD e Sistema PETRVS
 
 - **Arquivo:** `ORIENTACOES_PETRVS.md` | **Tipo:** Documento técnico de orientação operacional (não normativo)
 - **Fontes principais:** FAQ oficial do Webatendimento PETRVS/PGD, Manual de Novos Fluxos do Plano de Trabalho (Versão 3.0, de 2 de setembro de 2026) e Manual do Participante do Ministério da Saúde.
